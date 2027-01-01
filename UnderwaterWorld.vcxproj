@@ -95,6 +95,11 @@
     <ClCompile Include="src\Sections\EastHomes\PuffBuoyUnit.cpp" />
     <ClCompile Include="src\Sections\EastHomes\Sandy.cpp" />
     <ClCompile Include="src\Sections\EastHomes\SandyTreedomeUnit.cpp" />
+    <ClCompile Include="src\Sections\Harbor\Harbor.cpp" />
+    <ClCompile Include="src\Sections\Harbor\HarborKioskUnit.cpp" />
+    <ClCompile Include="src\Sections\Harbor\HarborUnit.cpp" />
+    <ClCompile Include="src\Sections\Harbor\Rocket.cpp" />
+    <ClCompile Include="src\Sections\Harbor\WaterCraftUnit.cpp" />
     <ClCompile Include="src\Sections\Restaurants\BoatCarUnit.cpp" />
     <ClCompile Include="src\Sections\Restaurants\BoatmobileUnit.cpp" />
     <ClCompile Include="src\Sections\Restaurants\ChumBucketUnit.cpp" />
@@ -155,6 +160,10 @@
     <ClInclude Include="src\Sections\EastHomes\PuffBuoyUnit.h" />
     <ClInclude Include="src\Sections\EastHomes\Sandy.h" />
     <ClInclude Include="src\Sections\EastHomes\SandyTreedomeUnit.h" />
+    <ClInclude Include="src\Sections\Harbor\HarborKioskUnit.h" />
+    <ClInclude Include="src\Sections\Harbor\HarborUnit.h" />
+    <ClInclude Include="src\Sections\Harbor\Rocket.h" />
+    <ClInclude Include="src\Sections\Harbor\WaterCraftUnit.h" />
     <ClInclude Include="src\Sections\Restaurants\BoatCarUnit.h" />
     <ClInclude Include="src\Sections\Restaurants\BoatmobileUnit.h" />
     <ClInclude Include="src\Sections\Restaurants\ChumBucketUnit.h" />

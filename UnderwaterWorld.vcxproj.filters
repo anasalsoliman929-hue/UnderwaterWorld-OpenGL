@@ -7,6 +7,7 @@
     <Filter Include="src\Sections"><UniqueIdentifier>{6b34d37d-b319-5239-a914-5e6ba420f75c}</UniqueIdentifier></Filter>
     <Filter Include="src\Sections\AmusementPark"><UniqueIdentifier>{3a9bfa90-f732-5993-803b-176e2a17525c}</UniqueIdentifier></Filter>
     <Filter Include="src\Sections\EastHomes"><UniqueIdentifier>{e2334a28-5aa1-5dab-a88b-7814e8e6cbb6}</UniqueIdentifier></Filter>
+    <Filter Include="src\Sections\Harbor"><UniqueIdentifier>{f7a4c119-3ea6-5eec-a147-8e6c8604a283}</UniqueIdentifier></Filter>
     <Filter Include="src\Sections\Restaurants"><UniqueIdentifier>{2acbf0a3-4d45-5600-8293-88c53a9a5b38}</UniqueIdentifier></Filter>
     <Filter Include="src\Sections\WestHomes"><UniqueIdentifier>{7b8ab053-cf19-5337-bbb9-ad0a6bd69080}</UniqueIdentifier></Filter>
     <Filter Include="src\Vehicles"><UniqueIdentifier>{cb6252d0-88e4-5bcf-8d39-dff86e713471}</UniqueIdentifier></Filter>
@@ -46,6 +47,11 @@
     <ClCompile Include="src\Sections\EastHomes\PuffBuoyUnit.cpp"><Filter>src\Sections\EastHomes</Filter></ClCompile>
     <ClCompile Include="src\Sections\EastHomes\Sandy.cpp"><Filter>src\Sections\EastHomes</Filter></ClCompile>
     <ClCompile Include="src\Sections\EastHomes\SandyTreedomeUnit.cpp"><Filter>src\Sections\EastHomes</Filter></ClCompile>
+    <ClCompile Include="src\Sections\Harbor\Harbor.cpp"><Filter>src\Sections\Harbor</Filter></ClCompile>
+    <ClCompile Include="src\Sections\Harbor\HarborKioskUnit.cpp"><Filter>src\Sections\Harbor</Filter></ClCompile>
+    <ClCompile Include="src\Sections\Harbor\HarborUnit.cpp"><Filter>src\Sections\Harbor</Filter></ClCompile>
+    <ClCompile Include="src\Sections\Harbor\Rocket.cpp"><Filter>src\Sections\Harbor</Filter></ClCompile>
+    <ClCompile Include="src\Sections\Harbor\WaterCraftUnit.cpp"><Filter>src\Sections\Harbor</Filter></ClCompile>
     <ClCompile Include="src\Sections\Restaurants\BoatCarUnit.cpp"><Filter>src\Sections\Restaurants</Filter></ClCompile>
     <ClCompile Include="src\Sections\Restaurants\BoatmobileUnit.cpp"><Filter>src\Sections\Restaurants</Filter></ClCompile>
     <ClCompile Include="src\Sections\Restaurants\ChumBucketUnit.cpp"><Filter>src\Sections\Restaurants</Filter></ClCompile>
@@ -106,6 +112,10 @@
     <ClInclude Include="src\Sections\EastHomes\PuffBuoyUnit.h"><Filter>src\Sections\EastHomes</Filter></ClInclude>
     <ClInclude Include="src\Sections\EastHomes\Sandy.h"><Filter>src\Sections\EastHomes</Filter></ClInclude>
     <ClInclude Include="src\Sections\EastHomes\SandyTreedomeUnit.h"><Filter>src\Sections\EastHomes</Filter></ClInclude>
+    <ClInclude Include="src\Sections\Harbor\HarborKioskUnit.h"><Filter>src\Sections\Harbor</Filter></ClInclude>
+    <ClInclude Include="src\Sections\Harbor\HarborUnit.h"><Filter>src\Sections\Harbor</Filter></ClInclude>
+    <ClInclude Include="src\Sections\Harbor\Rocket.h"><Filter>src\Sections\Harbor</Filter></ClInclude>
+    <ClInclude Include="src\Sections\Harbor\WaterCraftUnit.h"><Filter>src\Sections\Harbor</Filter></ClInclude>
     <ClInclude Include="src\Sections\Restaurants\BoatCarUnit.h"><Filter>src\Sections\Restaurants</Filter></ClInclude>
     <ClInclude Include="src\Sections\Restaurants\BoatmobileUnit.h"><Filter>src\Sections\Restaurants</Filter></ClInclude>
     <ClInclude Include="src\Sections\Restaurants\ChumBucketUnit.h"><Filter>src\Sections\Restaurants</Filter></ClInclude>

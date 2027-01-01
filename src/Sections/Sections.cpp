@@ -9,4 +9,5 @@ void RegisterSections(Scene& scene)
 	extern void AddEastHomes(Scene&); AddEastHomes(scene);           // v3: البيوت الشرقية: قبة ساندي والمرساة والعوّامة
 	extern void AddRestaurants(Scene&); AddRestaurants(scene);       // v4: المطعمان وساحتهما والسيارة الزرقاء
 	extern void AddAmusementPark(Scene&); AddAmusementPark(scene);   // v5: مدينة الألعاب والسور والصالة
+	extern void AddHarbor(Scene&); AddHarbor(scene);                 // v6: الشاطئ: الرصيف ومكتب الميناء والمنارة والصاروخ والمركبات المائية
 }
