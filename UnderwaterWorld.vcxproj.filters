@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src"><UniqueIdentifier>{34ef91a0-2e99-5173-b93b-60637269e146}</UniqueIdentifier></Filter>
+    <Filter Include="src\Characters"><UniqueIdentifier>{64b90481-9141-579d-8088-bba384ffd7d2}</UniqueIdentifier></Filter>
+    <Filter Include="src\Core"><UniqueIdentifier>{e9c221f9-c22a-5cd1-8408-15c2c8933540}</UniqueIdentifier></Filter>
+    <Filter Include="src\Sections"><UniqueIdentifier>{6b34d37d-b319-5239-a914-5e6ba420f75c}</UniqueIdentifier></Filter>
+    <Filter Include="src\Vehicles"><UniqueIdentifier>{cb6252d0-88e4-5bcf-8d39-dff86e713471}</UniqueIdentifier></Filter>
+    <Filter Include="src\World"><UniqueIdentifier>{af48df63-ae45-5d5c-9ee2-79d7ffe85083}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Camera.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Collision.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Game.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Graphics.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Light.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Model.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Scene.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Sound.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Texture.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\main.cpp"><Filter>src</Filter></ClCompile>
+    <ClCompile Include="src\Characters\CharacterBase.cpp"><Filter>src\Characters</Filter></ClCompile>
+    <ClCompile Include="src\Characters\Diver.cpp"><Filter>src\Characters</Filter></ClCompile>
+    <ClCompile Include="src\Characters\Player.cpp"><Filter>src\Characters</Filter></ClCompile>
+    <ClCompile Include="src\Characters\Resident.cpp"><Filter>src\Characters</Filter></ClCompile>
+    <ClCompile Include="src\Core\Door.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Core\DrawUtils.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Core\HomeUnitBase.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Core\HouseItems.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Core\HouseUnitBase.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Core\Hud.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Core\UnitDoor.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Core\WorldUnitsManager.cpp"><Filter>src\Core</Filter></ClCompile>
+    <ClCompile Include="src\Sections\Sections.cpp"><Filter>src\Sections</Filter></ClCompile>
+    <ClCompile Include="src\Vehicles\DrivableUnit.cpp"><Filter>src\Vehicles</Filter></ClCompile>
+    <ClCompile Include="src\World\Bubbles.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\FishSchool.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\Lake.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\Mirror.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\Reflector.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\Roads.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\Skybox.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\Terrain.cpp"><Filter>src\World</Filter></ClCompile>
+    <ClCompile Include="src\World\WaterSurface.cpp"><Filter>src\World</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Camera.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Collision.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Common.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Game.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Graphics.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Input.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Light.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Model.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Objects.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Scene.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Sound.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Texture.h"><Filter>src</Filter></ClInclude>
+    <ClInclude Include="src\Characters\CharacterBase.h"><Filter>src\Characters</Filter></ClInclude>
+    <ClInclude Include="src\Characters\Diver.h"><Filter>src\Characters</Filter></ClInclude>
+    <ClInclude Include="src\Characters\Player.h"><Filter>src\Characters</Filter></ClInclude>
+    <ClInclude Include="src\Characters\Resident.h"><Filter>src\Characters</Filter></ClInclude>
+    <ClInclude Include="src\Core\Door.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Core\DrawUtils.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Core\HomeUnitBase.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Core\HouseItems.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Core\HouseUnitBase.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Core\Hud.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Core\UnitDoor.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Core\WorldUnitsManager.h"><Filter>src\Core</Filter></ClInclude>
+    <ClInclude Include="src\Sections\Sections.h"><Filter>src\Sections</Filter></ClInclude>
+    <ClInclude Include="src\Vehicles\DrivableUnit.h"><Filter>src\Vehicles</Filter></ClInclude>
+    <ClInclude Include="src\World\Bubbles.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\FishSchool.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\Lake.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\Mirror.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\Reflector.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\Roads.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\Skybox.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\Terrain.h"><Filter>src\World</Filter></ClInclude>
+    <ClInclude Include="src\World\WaterSurface.h"><Filter>src\World</Filter></ClInclude>
+  </ItemGroup>
+</Project>

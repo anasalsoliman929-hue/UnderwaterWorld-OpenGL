@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8D3F6A52-1C7B-4E90-A4D1-6B2E9F305C17}</ProjectGuid>
+    <RootNamespace>UnderwaterWorld</RootNamespace>
+    <ProjectName>UnderwaterWorld</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v110</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v110</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>OPENGL32.lib;GLU32.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalDependencies>OPENGL32.lib;GLU32.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Camera.cpp" />
+    <ClCompile Include="src\Collision.cpp" />
+    <ClCompile Include="src\Game.cpp" />
+    <ClCompile Include="src\Graphics.cpp" />
+    <ClCompile Include="src\Light.cpp" />
+    <ClCompile Include="src\Model.cpp" />
+    <ClCompile Include="src\Scene.cpp" />
+    <ClCompile Include="src\Sound.cpp" />
+    <ClCompile Include="src\Texture.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\Characters\CharacterBase.cpp" />
+    <ClCompile Include="src\Characters\Diver.cpp" />
+    <ClCompile Include="src\Characters\Player.cpp" />
+    <ClCompile Include="src\Characters\Resident.cpp" />
+    <ClCompile Include="src\Core\Door.cpp" />
+    <ClCompile Include="src\Core\DrawUtils.cpp" />
+    <ClCompile Include="src\Core\HomeUnitBase.cpp" />
+    <ClCompile Include="src\Core\HouseItems.cpp" />
+    <ClCompile Include="src\Core\HouseUnitBase.cpp" />
+    <ClCompile Include="src\Core\Hud.cpp" />
+    <ClCompile Include="src\Core\UnitDoor.cpp" />
+    <ClCompile Include="src\Core\WorldUnitsManager.cpp" />
+    <ClCompile Include="src\Sections\Sections.cpp" />
+    <ClCompile Include="src\Vehicles\DrivableUnit.cpp" />
+    <ClCompile Include="src\World\Bubbles.cpp" />
+    <ClCompile Include="src\World\FishSchool.cpp" />
+    <ClCompile Include="src\World\Lake.cpp" />
+    <ClCompile Include="src\World\Mirror.cpp" />
+    <ClCompile Include="src\World\Reflector.cpp" />
+    <ClCompile Include="src\World\Roads.cpp" />
+    <ClCompile Include="src\World\Skybox.cpp" />
+    <ClCompile Include="src\World\Terrain.cpp" />
+    <ClCompile Include="src\World\WaterSurface.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Camera.h" />
+    <ClInclude Include="src\Collision.h" />
+    <ClInclude Include="src\Common.h" />
+    <ClInclude Include="src\Game.h" />
+    <ClInclude Include="src\Graphics.h" />
+    <ClInclude Include="src\Input.h" />
+    <ClInclude Include="src\Light.h" />
+    <ClInclude Include="src\Model.h" />
+    <ClInclude Include="src\Objects.h" />
+    <ClInclude Include="src\Scene.h" />
+    <ClInclude Include="src\Sound.h" />
+    <ClInclude Include="src\Texture.h" />
+    <ClInclude Include="src\Characters\CharacterBase.h" />
+    <ClInclude Include="src\Characters\Diver.h" />
+    <ClInclude Include="src\Characters\Player.h" />
+    <ClInclude Include="src\Characters\Resident.h" />
+    <ClInclude Include="src\Core\Door.h" />
+    <ClInclude Include="src\Core\DrawUtils.h" />
+    <ClInclude Include="src\Core\HomeUnitBase.h" />
+    <ClInclude Include="src\Core\HouseItems.h" />
+    <ClInclude Include="src\Core\HouseUnitBase.h" />
+    <ClInclude Include="src\Core\Hud.h" />
+    <ClInclude Include="src\Core\UnitDoor.h" />
+    <ClInclude Include="src\Core\WorldUnitsManager.h" />
+    <ClInclude Include="src\Sections\Sections.h" />
+    <ClInclude Include="src\Vehicles\DrivableUnit.h" />
+    <ClInclude Include="src\World\Bubbles.h" />
+    <ClInclude Include="src\World\FishSchool.h" />
+    <ClInclude Include="src\World\Lake.h" />
+    <ClInclude Include="src\World\Mirror.h" />
+    <ClInclude Include="src\World\Reflector.h" />
+    <ClInclude Include="src\World\Roads.h" />
+    <ClInclude Include="src\World\Skybox.h" />
+    <ClInclude Include="src\World\Terrain.h" />
+    <ClInclude Include="src\World\WaterSurface.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
