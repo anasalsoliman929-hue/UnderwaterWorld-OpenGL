@@ -7,60 +7,57 @@ The project is designed with a modular architecture, allowing each world section
 
 ---
 
-## 📸 Project Gallery
+## 📸 Screenshots
 
-### 🌊 Underwater Environment
-
+### 🌊 Underwater World
 <p align="center">
-  <img src="docs/screenshots/16_coral_reef.png" width="49%" alt="Coral Reef">
-  <img src="docs/screenshots/17_deep_trench.png" width="49%" alt="Deep Trench">
+  <img src="docs/screenshots/16_coral_reef.png" width="49%">
+  <img src="docs/screenshots/17_deep_trench.png" width="49%">
+  <img src="docs/screenshots/18_water_surface.png" width="49%">
+  <img src="docs/screenshots/01_village_road_spawn.png" width="49%">
 </p>
 
+### 🏠 Buildings & Locations
 <p align="center">
-  <img src="docs/screenshots/18_water_surface.png" width="49%" alt="Water Surface">
+  <img src="docs/screenshots/05_pineapple_house.png" width="49%">
+  <img src="docs/screenshots/06_pineapple_interior.png" width="49%">
+  <img src="docs/screenshots/07_patrick_rock_closed.png" width="49%">
+  <img src="docs/screenshots/08_patrick_rock_lifted.png" width="49%">
+  <img src="docs/screenshots/09_patrick_rock_interior.png" width="49%">
+  <img src="docs/screenshots/19_squidward_moai.png" width="49%">
+  <img src="docs/screenshots/20_sandy_treedome.png" width="49%">
+  <img src="docs/screenshots/21_chum_bucket.png" width="49%">
+  <img src="docs/screenshots/22_krabs_anchor.png" width="49%">
+  <img src="docs/screenshots/23_puff_buoy.png" width="49%">
 </p>
 
-### 🏠 West Homes
-
+### 🍔 Restaurants & Amusement Park
 <p align="center">
-  <img src="docs/screenshots/05_pineapple_house.png" width="49%" alt="Pineapple House">
-  <img src="docs/screenshots/06_pineapple_interior.png" width="49%" alt="Pineapple House Interior">
+  <img src="docs/screenshots/03_krusty_krab_front.png" width="49%">
+  <img src="docs/screenshots/04_krusty_krab_interior.png" width="49%">
+  <img src="docs/screenshots/14_amusement_park.png" width="49%">
+  <img src="docs/screenshots/15_arcade_interior.png" width="49%">
+  <img src="docs/screenshots/02_conch_street.png" width="49%">
 </p>
 
+### ⚓ Harbor & Vehicles
 <p align="center">
-  <img src="docs/screenshots/07_patrick_rock_closed.png" width="49%" alt="Patrick's Rock">
-  <img src="docs/screenshots/08_patrick_rock_lifted.png" width="49%" alt="Patrick's Rock Open">
+  <img src="docs/screenshots/10_harbor.png" width="49%">
+  <img src="docs/screenshots/11_harbor_kiosk_interior.png" width="49%">
+  <img src="docs/screenshots/12_rocket_sine_wave.png" width="49%">
+  <img src="docs/screenshots/13_harbor_boats_lighthouse.png" width="49%">
+  <img src="docs/screenshots/25_drivers_seat.png" width="49%">
+  <img src="docs/screenshots/26_boatmobile.png" width="49%">
+  <img src="docs/screenshots/27_driving_tugboat.png" width="49%">
 </p>
 
+### 🎮 Gameplay & Characters
 <p align="center">
-  <img src="docs/screenshots/09_patrick_rock_interior.png" width="49%" alt="Patrick's Rock Interior">
-  <img src="docs/screenshots/19_squidward_moai.png" width="49%" alt="Squidward's Moai House">
+  <img src="docs/screenshots/28_residents.png" width="49%">
+  <img src="docs/screenshots/29_player_diver.png" width="49%">
+  <img src="docs/screenshots/30_house_keys_zxc.png" width="49%">
+  <img src="docs/screenshots/24_mirror_reflection.png" width="49%">
 </p>
-
-### 🏡 East Homes
-
-<p align="center">
-  <img src="docs/screenshots/20_sandy_treedome.png" width="49%" alt="Sandy's Treedome">
-  <img src="docs/screenshots/22_krabs_anchor.png" width="49%" alt="Krabs Anchor">
-</p>
-
-<p align="center">
-  <img src="docs/screenshots/23_puff_buoy.png" width="49%" alt="Mrs. Puff's Boating School">
-</p>
-
-### 🎡 Amusement Park
-
-<p align="center">
-  <img src="docs/screenshots/14_amusement_park.png" width="49%" alt="Amusement Park">
-  <img src="docs/screenshots/15_arcade_interior.png" width="49%" alt="Arcade Interior">
-</p>
-
-### ✨ Special Effects
-
-<p align="center">
-  <img src="docs/screenshots/24_mirror_reflection.png" width="70%" alt="Mirror Reflection">
-</p>
-
 ---
 
 ## ✨ Features
