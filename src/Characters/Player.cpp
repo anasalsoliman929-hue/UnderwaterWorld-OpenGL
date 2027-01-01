@@ -2,7 +2,7 @@
 #include "Characters/Player.h"
 #include "Core/DrawUtils.h"
 
-static const float WALK_SPEED = 3.0f, RUN_SPEED = 10.0f, BACK_SPEED = 2.0f;      // م/ث
+static const float WALK_SPEED = 3.0f, RUN_SPEED = 7.0f, BACK_SPEED = 2.0f;      // م/ث
 static const float JUMP_SPEED = 5.0f, GRAVITY = 12.0f;                          // ارتفاع القفزة = v²/2g ≈ 1.04 م
 static const float LAND_TIME = 0.28f, BOARD_TIME = 1.1f;
 

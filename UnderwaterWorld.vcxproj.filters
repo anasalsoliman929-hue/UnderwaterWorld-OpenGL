@@ -5,6 +5,7 @@
     <Filter Include="src\Characters"><UniqueIdentifier>{64b90481-9141-579d-8088-bba384ffd7d2}</UniqueIdentifier></Filter>
     <Filter Include="src\Core"><UniqueIdentifier>{e9c221f9-c22a-5cd1-8408-15c2c8933540}</UniqueIdentifier></Filter>
     <Filter Include="src\Sections"><UniqueIdentifier>{6b34d37d-b319-5239-a914-5e6ba420f75c}</UniqueIdentifier></Filter>
+    <Filter Include="src\Sections\WestHomes"><UniqueIdentifier>{7b8ab053-cf19-5337-bbb9-ad0a6bd69080}</UniqueIdentifier></Filter>
     <Filter Include="src\Vehicles"><UniqueIdentifier>{cb6252d0-88e4-5bcf-8d39-dff86e713471}</UniqueIdentifier></Filter>
     <Filter Include="src\World"><UniqueIdentifier>{af48df63-ae45-5d5c-9ee2-79d7ffe85083}</UniqueIdentifier></Filter>
   </ItemGroup>
@@ -32,6 +33,13 @@
     <ClCompile Include="src\Core\UnitDoor.cpp"><Filter>src\Core</Filter></ClCompile>
     <ClCompile Include="src\Core\WorldUnitsManager.cpp"><Filter>src\Core</Filter></ClCompile>
     <ClCompile Include="src\Sections\Sections.cpp"><Filter>src\Sections</Filter></ClCompile>
+    <ClCompile Include="src\Sections\WestHomes\Patrick.cpp"><Filter>src\Sections\WestHomes</Filter></ClCompile>
+    <ClCompile Include="src\Sections\WestHomes\PatrickRockUnit.cpp"><Filter>src\Sections\WestHomes</Filter></ClCompile>
+    <ClCompile Include="src\Sections\WestHomes\PineappleHomeUnit.cpp"><Filter>src\Sections\WestHomes</Filter></ClCompile>
+    <ClCompile Include="src\Sections\WestHomes\SpongeBob.cpp"><Filter>src\Sections\WestHomes</Filter></ClCompile>
+    <ClCompile Include="src\Sections\WestHomes\Squidward.cpp"><Filter>src\Sections\WestHomes</Filter></ClCompile>
+    <ClCompile Include="src\Sections\WestHomes\SquidwardMoaiUnit.cpp"><Filter>src\Sections\WestHomes</Filter></ClCompile>
+    <ClCompile Include="src\Sections\WestHomes\WestHomes.cpp"><Filter>src\Sections\WestHomes</Filter></ClCompile>
     <ClCompile Include="src\Vehicles\DrivableUnit.cpp"><Filter>src\Vehicles</Filter></ClCompile>
     <ClCompile Include="src\World\Bubbles.cpp"><Filter>src\World</Filter></ClCompile>
     <ClCompile Include="src\World\FishSchool.cpp"><Filter>src\World</Filter></ClCompile>
@@ -69,6 +77,12 @@
     <ClInclude Include="src\Core\UnitDoor.h"><Filter>src\Core</Filter></ClInclude>
     <ClInclude Include="src\Core\WorldUnitsManager.h"><Filter>src\Core</Filter></ClInclude>
     <ClInclude Include="src\Sections\Sections.h"><Filter>src\Sections</Filter></ClInclude>
+    <ClInclude Include="src\Sections\WestHomes\Patrick.h"><Filter>src\Sections\WestHomes</Filter></ClInclude>
+    <ClInclude Include="src\Sections\WestHomes\PatrickRockUnit.h"><Filter>src\Sections\WestHomes</Filter></ClInclude>
+    <ClInclude Include="src\Sections\WestHomes\PineappleHomeUnit.h"><Filter>src\Sections\WestHomes</Filter></ClInclude>
+    <ClInclude Include="src\Sections\WestHomes\SpongeBob.h"><Filter>src\Sections\WestHomes</Filter></ClInclude>
+    <ClInclude Include="src\Sections\WestHomes\Squidward.h"><Filter>src\Sections\WestHomes</Filter></ClInclude>
+    <ClInclude Include="src\Sections\WestHomes\SquidwardMoaiUnit.h"><Filter>src\Sections\WestHomes</Filter></ClInclude>
     <ClInclude Include="src\Vehicles\DrivableUnit.h"><Filter>src\Vehicles</Filter></ClInclude>
     <ClInclude Include="src\World\Bubbles.h"><Filter>src\World</Filter></ClInclude>
     <ClInclude Include="src\World\FishSchool.h"><Filter>src\World</Filter></ClInclude>

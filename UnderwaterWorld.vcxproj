@@ -85,6 +85,13 @@
     <ClCompile Include="src\Core\UnitDoor.cpp" />
     <ClCompile Include="src\Core\WorldUnitsManager.cpp" />
     <ClCompile Include="src\Sections\Sections.cpp" />
+    <ClCompile Include="src\Sections\WestHomes\Patrick.cpp" />
+    <ClCompile Include="src\Sections\WestHomes\PatrickRockUnit.cpp" />
+    <ClCompile Include="src\Sections\WestHomes\PineappleHomeUnit.cpp" />
+    <ClCompile Include="src\Sections\WestHomes\SpongeBob.cpp" />
+    <ClCompile Include="src\Sections\WestHomes\Squidward.cpp" />
+    <ClCompile Include="src\Sections\WestHomes\SquidwardMoaiUnit.cpp" />
+    <ClCompile Include="src\Sections\WestHomes\WestHomes.cpp" />
     <ClCompile Include="src\Vehicles\DrivableUnit.cpp" />
     <ClCompile Include="src\World\Bubbles.cpp" />
     <ClCompile Include="src\World\FishSchool.cpp" />
@@ -122,6 +129,12 @@
     <ClInclude Include="src\Core\UnitDoor.h" />
     <ClInclude Include="src\Core\WorldUnitsManager.h" />
     <ClInclude Include="src\Sections\Sections.h" />
+    <ClInclude Include="src\Sections\WestHomes\Patrick.h" />
+    <ClInclude Include="src\Sections\WestHomes\PatrickRockUnit.h" />
+    <ClInclude Include="src\Sections\WestHomes\PineappleHomeUnit.h" />
+    <ClInclude Include="src\Sections\WestHomes\SpongeBob.h" />
+    <ClInclude Include="src\Sections\WestHomes\Squidward.h" />
+    <ClInclude Include="src\Sections\WestHomes\SquidwardMoaiUnit.h" />
     <ClInclude Include="src\Vehicles\DrivableUnit.h" />
     <ClInclude Include="src\World\Bubbles.h" />
     <ClInclude Include="src\World\FishSchool.h" />
