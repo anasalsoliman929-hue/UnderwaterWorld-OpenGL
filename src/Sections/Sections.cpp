@@ -6,4 +6,5 @@
 void RegisterSections(Scene& scene)
 {
 	extern void AddWestHomes(Scene&); AddWestHomes(scene);           // v2: البيوت الغربية: الأناناس وصخرة باتريك وبيت شفيق
+	extern void AddEastHomes(Scene&); AddEastHomes(scene);           // v3: البيوت الشرقية: قبة ساندي والمرساة والعوّامة
 }

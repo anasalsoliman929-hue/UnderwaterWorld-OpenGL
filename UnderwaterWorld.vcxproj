@@ -85,6 +85,13 @@
     <ClCompile Include="src\Core\UnitDoor.cpp" />
     <ClCompile Include="src\Core\WorldUnitsManager.cpp" />
     <ClCompile Include="src\Sections\Sections.cpp" />
+    <ClCompile Include="src\Sections\EastHomes\EastHomes.cpp" />
+    <ClCompile Include="src\Sections\EastHomes\KrabsAnchorUnit.cpp" />
+    <ClCompile Include="src\Sections\EastHomes\MrsPuff.cpp" />
+    <ClCompile Include="src\Sections\EastHomes\Pearl.cpp" />
+    <ClCompile Include="src\Sections\EastHomes\PuffBuoyUnit.cpp" />
+    <ClCompile Include="src\Sections\EastHomes\Sandy.cpp" />
+    <ClCompile Include="src\Sections\EastHomes\SandyTreedomeUnit.cpp" />
     <ClCompile Include="src\Sections\WestHomes\Patrick.cpp" />
     <ClCompile Include="src\Sections\WestHomes\PatrickRockUnit.cpp" />
     <ClCompile Include="src\Sections\WestHomes\PineappleHomeUnit.cpp" />
@@ -129,6 +136,12 @@
     <ClInclude Include="src\Core\UnitDoor.h" />
     <ClInclude Include="src\Core\WorldUnitsManager.h" />
     <ClInclude Include="src\Sections\Sections.h" />
+    <ClInclude Include="src\Sections\EastHomes\KrabsAnchorUnit.h" />
+    <ClInclude Include="src\Sections\EastHomes\MrsPuff.h" />
+    <ClInclude Include="src\Sections\EastHomes\Pearl.h" />
+    <ClInclude Include="src\Sections\EastHomes\PuffBuoyUnit.h" />
+    <ClInclude Include="src\Sections\EastHomes\Sandy.h" />
+    <ClInclude Include="src\Sections\EastHomes\SandyTreedomeUnit.h" />
     <ClInclude Include="src\Sections\WestHomes\Patrick.h" />
     <ClInclude Include="src\Sections\WestHomes\PatrickRockUnit.h" />
     <ClInclude Include="src\Sections\WestHomes\PineappleHomeUnit.h" />
