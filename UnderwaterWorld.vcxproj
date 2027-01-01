@@ -85,6 +85,9 @@
     <ClCompile Include="src\Core\UnitDoor.cpp" />
     <ClCompile Include="src\Core\WorldUnitsManager.cpp" />
     <ClCompile Include="src\Sections\Sections.cpp" />
+    <ClCompile Include="src\Sections\AmusementPark\AmusementPark.cpp" />
+    <ClCompile Include="src\Sections\AmusementPark\AmusementParkUnit.cpp" />
+    <ClCompile Include="src\Sections\AmusementPark\Rides.cpp" />
     <ClCompile Include="src\Sections\EastHomes\EastHomes.cpp" />
     <ClCompile Include="src\Sections\EastHomes\KrabsAnchorUnit.cpp" />
     <ClCompile Include="src\Sections\EastHomes\MrsPuff.cpp" />
@@ -144,6 +147,8 @@
     <ClInclude Include="src\Core\UnitDoor.h" />
     <ClInclude Include="src\Core\WorldUnitsManager.h" />
     <ClInclude Include="src\Sections\Sections.h" />
+    <ClInclude Include="src\Sections\AmusementPark\AmusementParkUnit.h" />
+    <ClInclude Include="src\Sections\AmusementPark\Rides.h" />
     <ClInclude Include="src\Sections\EastHomes\KrabsAnchorUnit.h" />
     <ClInclude Include="src\Sections\EastHomes\MrsPuff.h" />
     <ClInclude Include="src\Sections\EastHomes\Pearl.h" />
