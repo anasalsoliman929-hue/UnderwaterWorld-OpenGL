@@ -1,96 +1,115 @@
-# UnderwaterWorld – Phase 2
-### 3D Underwater World | C++ & OpenGL
+# 🌊 UnderwaterWorld – Phase 2
+### 3D Underwater World | C++ | OpenGL
 
-مشروع برمجي لإنشاء عالم ثلاثي الأبعاد تحت الماء باستخدام C++ وOpenGL التقليدي (Legacy OpenGL)، دون الاعتماد على مكتبات خارجية أو نماذج ثلاثية الأبعاد جاهزة.
+An interactive 3D underwater world developed using **C++ and Legacy OpenGL**, featuring custom environments, interactive buildings, characters, vehicles, lighting, reflections, and sound effects.
 
-## AI Assistance Disclosure
-تم الاستعانة بأداة Claude من Anthropic في تطوير أجزاء من المشروع، بما يشمل بعض الأصناف العامة والمباني والشخصيات والمركبات ومولدات الخامات والأصوات وتقسيم المشروع إلى إصدارات. لا يحتوي المشروع على نماذج ثلاثية الأبعاد جاهزة أو مكتبات خارجية. تقع مسؤولية مراجعة الكود وفهمه واختباره والاستعداد لمناقشته على أعضاء فريق المشروع، وفق متطلبات المقرر.
+The project is designed with a modular architecture, allowing each world section to be developed and integrated independently.
 
-## Project Versions
+---
 
-يتكون المشروع من ستة إصدارات تراكمية، بحيث يضيف كل إصدار قسماً جديداً إلى الإصدار السابق.
+## 📸 Project Gallery
 
-| Version | Section | Features |
-|---|---|---|
-| V1 | Core World | الأصناف العامة، الأرضية، البحيرة، الطرق والإنارة، الأعشاب، المرجان، الفقاعات، الأسماك والسماء |
-| V2 | WestHomes | منزل الأناناس، صخرة باتريك، منزل شفيق |
-| V3 | EastHomes | قبة ساندي، المرساة، العوّامة |
-| V4 | Restaurants | المطعمان، الساحة، السيارة الزرقاء |
-| V5 | AmusementPark | مدينة الألعاب، السور، صالة الألعاب |
-| V6 | Harbor | الرصيف، مكتب الميناء، المنارة، الصاروخ والمركبات المائية |
+### 🌊 Underwater Environment
 
-رقم الإصدار الحالي محفوظ في `VERSION.txt`.
+<p align="center">
+  <img src="docs/screenshots/16_coral_reef.png" width="49%" alt="Coral Reef">
+  <img src="docs/screenshots/17_deep_trench.png" width="49%" alt="Deep Trench">
+</p>
 
-## Requirements & Installation
+<p align="center">
+  <img src="docs/screenshots/18_water_surface.png" width="49%" alt="Water Surface">
+</p>
 
-**Development Environment:** Visual Studio 2012
+### 🏠 West Homes
 
-1. فك ضغط ملفات المشروع.
-2. افتح `UnderwaterWorld.sln`.
-3. اختر `Build > Rebuild Solution`.
-4. شغّل المشروع باستخدام `Ctrl + F5`.
+<p align="center">
+  <img src="docs/screenshots/05_pineapple_house.png" width="49%" alt="Pineapple House">
+  <img src="docs/screenshots/06_pineapple_interior.png" width="49%" alt="Pineapple House Interior">
+</p>
 
-**For newer Visual Studio versions:**
-- انقر بزر الفأرة الأيمن على Solution.
-- اختر `Retarget Solution`.
-- نفّذ `Rebuild Solution`.
+<p align="center">
+  <img src="docs/screenshots/07_patrick_rock_closed.png" width="49%" alt="Patrick's Rock">
+  <img src="docs/screenshots/08_patrick_rock_lifted.png" width="49%" alt="Patrick's Rock Open">
+</p>
 
-## Controls
+<p align="center">
+  <img src="docs/screenshots/09_patrick_rock_interior.png" width="49%" alt="Patrick's Rock Interior">
+  <img src="docs/screenshots/19_squidward_moai.png" width="49%" alt="Squidward's Moai House">
+</p>
 
-### Character Movement
-| Key | Action |
-|---|---|
-| W / S | المشي للأمام والخلف |
-| A / D | الدوران |
-| Shift | الجري |
-| Space | القفز |
-| Mouse + Drag | تحريك زاوية النظر |
-| F | التفاعل مع العناصر وركوب المركبات |
-| Tab | التبديل بين أوضاع الكاميرا |
+### 🏡 East Homes
 
-### Interactive House Elements
-داخل المنازل الستة:
+<p align="center">
+  <img src="docs/screenshots/20_sandy_treedome.png" width="49%" alt="Sandy's Treedome">
+  <img src="docs/screenshots/22_krabs_anchor.png" width="49%" alt="Krabs Anchor">
+</p>
 
-| Key | Action |
-|---|---|
-| Z | المصباح |
-| X | الستارة |
-| C | المسجّل |
+<p align="center">
+  <img src="docs/screenshots/23_puff_buoy.png" width="49%" alt="Mrs. Puff's Boating School">
+</p>
 
-### Quick Navigation
-| Key | Destination |
-|---|---|
-| 1 | المنازل |
-| 2 | مطعم السلطع |
-| 3 | مدينة الألعاب |
-| 4 | الميناء |
-| 5 | منزل شفيق |
-| 6 | قبة ساندي |
-| 7 | Chum Bucket |
-| 8 | المرساة |
-| 9 | العوّامة |
+### 🎡 Amusement Park
 
-تعمل نقاط الانتقال عند إضافة القسم المرتبط بها إلى المشروع.
+<p align="center">
+  <img src="docs/screenshots/14_amusement_park.png" width="49%" alt="Amusement Park">
+  <img src="docs/screenshots/15_arcade_interior.png" width="49%" alt="Arcade Interior">
+</p>
 
-### Vehicle Controls
-| Key | Action |
-|---|---|
-| F | ركوب المركبة / الخروج |
-| W / S | التسارع / الرجوع |
-| A / D | الانعطاف |
-| Tab | تغيير منظور القيادة |
+### ✨ Special Effects
 
-### General Controls
-| Key | Action |
-|---|---|
-| F1 | لوحة التحكم بالمفاتيح |
-| F2 | Wireframe Mode |
-| F3 | Fog |
-| F4 | Collision Boxes |
-| M | كتم الصوت |
-| Esc | الخروج |
+<p align="center">
+  <img src="docs/screenshots/24_mirror_reflection.png" width="70%" alt="Mirror Reflection">
+</p>
 
-## Project Architecture
+---
+
+## ✨ Features
+
+- Fully designed underwater environment.
+- Custom terrain, roads, lake, and water surface.
+- Coral reefs, underwater plants, bubbles, and fish.
+- Multiple interactive buildings and locations.
+- Character movement and interaction.
+- Drivable vehicles and watercraft.
+- Dynamic lighting and underwater fog.
+- Mirror reflections using OpenGL Stencil Buffer.
+- Interactive doors and house elements.
+- Custom textures and sound effects.
+- Multiple camera perspectives.
+- Modular architecture for independent world sections.
+
+---
+
+## 🧩 Project Versions
+
+The project consists of six cumulative versions. Each version extends the previous one by adding a new section.
+
+| Version | Section | Main Additions |
+|:---:|---|---|
+| V1 | Core World | World foundation, terrain, lake, roads, lighting, coral, bubbles, fish, and skybox |
+| V2 | WestHomes | Pineapple House, Patrick's Rock, Squidward's Moai House |
+| V3 | EastHomes | Sandy's Treedome, Krabs Anchor, Puff Buoy |
+| V4 | Restaurants | Restaurants, surrounding area, and blue car |
+| V5 | AmusementPark | Amusement Park, fence, and arcade |
+| V6 | Harbor | Harbor dock, harbor office, lighthouse, rocket, and watercraft |
+
+Each version is cumulative and identified through `VERSION.txt`.
+
+---
+
+## 🛠️ Technologies
+
+- **Language:** C++
+- **Graphics API:** Legacy OpenGL
+- **Development Environment:** Visual Studio
+- **Asset Generation:** Python
+- **Version Control:** Git & GitHub
+
+No external 3D models or third-party graphics libraries are used.
+
+---
+
+## 🏗️ Project Architecture
 
 ```text
 UnderwaterWorld/
@@ -147,22 +166,28 @@ UnderwaterWorld/
 ├── sounds/
 ├── tools/
 └── docs/
+    ├── screenshots/
     ├── sections/
     └── WORK_SPLIT.md
 ```
 
-## Modular Section Architecture
+---
 
-يعتمد تصميم المشروع على تقسيم العالم إلى أقسام مستقلة لتسهيل التطوير والصيانة.
+## 🧱 Modular Section System
 
-لإضافة قسم جديد:
+Each section is designed as an independent module.
 
-1. إنشاء مجلد داخل `src/Sections/<SectionName>/` يحتوي على المباني والشخصيات والمركبات الخاصة بالقسم.
-2. إنشاء ملف `<SectionName>.cpp` يحتوي على دالة `Add<SectionName>(Scene& scene)`.
-3. إضافة استدعاء القسم إلى `src/Sections/Sections.cpp`.
-4. إضافة ملفات القسم إلى إعدادات المشروع `vcxproj`.
+To add a new section:
 
-تعتمد الأقسام على الأصناف الأساسية الموجودة في V1، ولا تعتمد على ملفات الأقسام الأخرى. يمكن إزالة أي قسم من المشهد بحذف تسجيله دون التأثير على بقية الأقسام.
+1. Create a folder inside `src/Sections/<SectionName>/`.
+2. Add the section's buildings, characters, and vehicles.
+3. Create a `<SectionName>.cpp` file containing an `Add<SectionName>(Scene& scene)` function.
+4. Register the section in `src/Sections/Sections.cpp`.
+5. Add the required source files to the Visual Studio project (`vcxproj`).
+
+Sections depend on the core classes from V1 and do not directly depend on other sections.
+
+Removing a section registration removes it from the world without affecting the remaining sections.
 
 ### Available Scene Functions
 
@@ -176,25 +201,120 @@ KeepClear()
 OpenLakeGate()
 ```
 
-## Asset Generation
+Building, dock, and resident positions can be customized by modifying their coordinates in the corresponding section registration function.
 
-يحتوي مجلد `tools/` على سكربتات Python المسؤولة عن توليد الأصول المستخدمة في المشروع:
+---
 
-- `make_*.py`: توليد الخامات والأصوات المشتركة.
-- `textures_<section>.py`: توليد خامات الأقسام.
-- `sounds_<section>.py`: توليد أصوات الأقسام.
+## 🎮 Controls
 
-## Documentation
+### Character Movement
 
-يحتوي مجلد `docs/sections/` على وثائق كل إصدار:
+| Key | Action |
+|---|---|
+| W / S | Move Forward / Backward |
+| A / D | Rotate |
+| Shift | Run |
+| Space | Jump |
+| Mouse + Drag | Look Around |
+| F | Interact / Enter or Exit Vehicles |
+| Tab | Switch Camera Mode |
 
-- `vN_FILES.md`: الملفات المضافة والمعدلة.
-- `vN_EXPLAIN.md`: شرح مكونات الإصدار.
+### House Interactions
 
-كما يحتوي `docs/WORK_SPLIT.md` على توثيق تقسيم العمل.
+Available inside the six houses:
 
-## Customization
+| Key | Action |
+|---|---|
+| Z | Toggle Light |
+| X | Toggle Curtains |
+| C | Toggle Radio |
 
-يمكن تغيير مواقع المباني والمراسي والسكان من خلال تعديل إحداثياتها داخل دالة تسجيل القسم الخاص بها.
+### Quick Navigation
 
-تتبع عناصر الرسم والتصادم والإضاءة والتفاعل مواقع العناصر بعد تعديل إحداثياتها.
+| Key | Destination |
+|---|---|
+| 1 | Houses |
+| 2 | Krusty Krab |
+| 3 | Amusement Park |
+| 4 | Harbor |
+| 5 | Squidward's House |
+| 6 | Sandy's Treedome |
+| 7 | Chum Bucket |
+| 8 | Krabs Anchor |
+| 9 | Puff Buoy |
+
+Some destinations become available only after their corresponding section is added.
+
+### Vehicle Controls
+
+| Key | Action |
+|---|---|
+| F | Enter / Exit Vehicle |
+| W / S | Accelerate / Reverse |
+| A / D | Steering |
+| Tab | Change Driving Camera |
+
+### General Controls
+
+| Key | Action |
+|---|---|
+| F1 | Controls Help |
+| F2 | Wireframe Mode |
+| F3 | Toggle Fog |
+| F4 | Collision Boxes |
+| M | Mute / Unmute Sound |
+| Esc | Exit |
+
+---
+
+## 🚀 Installation & Running
+
+### Requirements
+
+- Windows
+- Visual Studio 2012 or a compatible newer version
+- C++ development tools
+- Legacy OpenGL support
+
+### Running the Project
+
+1. Download or clone the repository.
+2. Open `UnderwaterWorld.sln`.
+3. Select **Build → Rebuild Solution**.
+4. Run using **Ctrl + F5**.
+
+For newer Visual Studio versions:
+
+1. Right-click the Solution.
+2. Select **Retarget Solution**.
+3. Rebuild the project.
+
+---
+
+## 🔊 Asset Generation
+
+The `tools/` directory contains Python scripts used to generate project assets.
+
+- `make_*.py` — Shared textures and sounds.
+- `textures_<section>.py` — Section-specific textures.
+- `sounds_<section>.py` — Section-specific sound effects.
+
+Generated assets are stored in the `textures/` and `sounds/` directories.
+
+---
+
+## 📚 Documentation
+
+Additional documentation is available inside `docs/`:
+
+- `docs/sections/` — Version-specific file lists and explanations.
+- `docs/WORK_SPLIT.md` — Project work distribution.
+- `docs/screenshots/` — Project screenshots.
+
+---
+
+## 👨‍💻 Development Notes
+
+This project was developed as a modular C++ and OpenGL application, with a focus on object-oriented design, reusable components, interactive environments, and independent world sections.
+
+**AI Assistance Disclosure:** AI assistance (Claude by Anthropic) was used in developing significant parts of the project, including shared classes, buildings, characters, vehicles, asset generators, and version organization. The project does not use ready-made 3D models or external libraries. All project components should be reviewed, understood, and tested before academic discussion, in accordance with course requirements.
